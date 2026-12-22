@@ -159,7 +159,7 @@ ADYRA AI aims to bring education and technology together to build a smarter lear
 
 Full Stack Developer | AI Enthusiast | Creative Thinker
 
-- GitHub: [Jeelviradiya2006](https://github.com/Jeelviradiya2006)
+- GitHub: (https://github.com/adityavaghasiya)
 
 ---
 
