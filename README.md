@@ -1,72 +1,75 @@
-# 🚀 ADYRA AI — Your Future. Your Learning. Your Intelligence.
+# 🚀 ADYRA AI — Learn. Create. Evolve.
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Welcome+to+ADYA+AI;Learn+Smarter.+Grow+Faster.;Powered+by+Artificial+Intelligence." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Welcome+to+ADYRA+AI;Your+Intelligent+Learning+Companion;Powered+by+Artificial+Intelligence;The+Future+of+Learning+Starts+Here." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <strong>Your Intelligent All-in-One AI Learning Platform</strong>
+  <b>An intelligent AI-powered ecosystem designed to transform learning, creativity, and personal growth.</b>
 </p>
 
 <p align="center">
-  An innovative AI-powered ecosystem designed to transform education, improve skills, and unlock human potential.
-</p>
-
-<p align="center">
-  🌐 <a href="https://jlearning-ai.vercel.app/">Live Demo</a> &nbsp; • &nbsp;
-  💻 <a href="https://github.com/Jeelviradiya2006">GitHub</a>
+  <a href="https://adya-ai.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_ADYRA_AI-8B5CF6?style=for-the-badge" />
+  </a>
+  <img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Development-22C55E?style=for-the-badge" />
 </p>
 
 ---
 
-## ✨ About ADYA AI
+## 🌌 About ADYRA AI
 
-**ADYA AI** is an intelligent, all-in-one AI-powered learning platform designed to make education smarter, easier, and more accessible.
+**ADYRA AI** is a next-generation AI-powered learning platform built to make education more intelligent, interactive, and accessible.
 
-It brings academic learning, programming, English communication, AI assistance, and creative activities together in one unified platform.
+It brings together artificial intelligence, education, programming, communication, and creativity into one unified digital ecosystem.
 
-Whether you are a school student, college student, programmer, or someone who wants to develop new skills, ADYA AI helps you learn, practice, and grow.
+Whether you're a school student, college student, developer, or lifelong learner, ADYRA AI helps you explore knowledge, improve your abilities, and grow with the power of AI.
 
-**Our mission is to make intelligent learning accessible to everyone.**
+> **One Intelligent Platform. Endless Opportunities.**
 
-## 🌟 Key Features
+## ✨ Core Features
 
 ### 🎓 Smart Education
 - Learning resources for students from Standard 1 to 12.
 - Science, Commerce, and Arts streams.
-- College-level B.Tech Computer Science learning.
+- Specialized B.Tech Computer Science learning.
 - Interactive academic learning experiences.
 
-### 🤖 AI-Powered Learning
-- Intelligent AI learning assistant.
-- Interactive doubt-solving experience.
+### 🤖 AI Learning Assistant
+- AI-powered doubt solving.
+- Intelligent explanations of complex topics.
+- Interactive learning conversations.
 - Personalized learning assistance.
-- Smarter and more engaging education.
 
-### 🗣️ English Communication
+### 🗣️ English & Communication
 - AI English conversation practice.
-- English speaking improvement.
+- Speaking improvement.
 - Grammar and vocabulary learning.
 - Interview preparation.
 - Communication skill development.
 
-### 💻 Programming & Development
+### 💻 Developer Zone
 - Online code compiler.
 - Multiple programming language support.
-- Coding practice and experimentation.
-- Programming concept learning.
+- Programming practice.
+- Coding and technical learning resources.
 
-### 🌍 Language & Creativity
+### 🌍 Language & Translation
 - English to Gujarati translation.
 - English to Hindi translation.
-- Drawing and creative activities.
-- Explore new ideas and improve creativity.
+- Multilingual learning assistance.
 
-### 📊 Performance & Growth
+### 🎨 Creativity & Innovation
+- Drawing and creative activities.
+- Explore new ideas.
+- Improve creative thinking.
+
+### 📊 Learning Analytics
 - Track learning performance.
-- Monitor scores and progress.
-- Visual growth analytics.
-- Understand your learning journey.
+- Monitor practice scores.
+- Visualize learning progress.
+- Measure personal growth.
 
 ---
 
@@ -74,43 +77,31 @@ Whether you are a school student, college student, programmer, or someone who wa
 
 | Technology | Purpose |
 |---|---|
-| React.js | Frontend Development |
+| React.js | Frontend |
 | JavaScript | Application Logic |
 | Node.js | Backend Runtime |
 | Express.js | Backend Framework |
 | MongoDB | Database |
-| AI APIs | AI-Powered Features |
-| Tailwind CSS | UI Styling |
+| AI APIs | Intelligent Features |
+| Tailwind CSS | Modern UI Styling |
 | Vercel | Deployment |
 
-*Technology list should reflect the actual implementation of the project.*
-
----
-
-## 📸 Project Preview
-
-<p align="center">
-  <a href="https://jlearning-ai.vercel.app/">
-    <img src="https://image.thum.io/get/width/1200/crop/800/https://jlearning-ai.vercel.app/" width="90%" alt="ADYA AI Preview"/>
-  </a>
-</p>
-
----
+*Technology stack may vary depending on the implementation of individual modules.*
 
 ## 🚀 Getting Started
 
-Follow these steps to run ADYA AI locally.
+Want to explore ADYRA AI locally? Follow these steps.
 
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
-git clone https://github.com/Jeelviradiya2006/Jlearning-ai.git
+git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-### 2. Navigate to the Project
+### 2. Navigate to Project
 
 ```bash
-cd Jlearning-ai
+cd adyra-ai
 ```
 
 ### 3. Install Dependencies
@@ -119,13 +110,23 @@ cd Jlearning-ai
 npm install
 ```
 
-### 4. Start the Development Server
+### 4. Configure Environment Variables
+
+Create a `.env` file and add the environment variables required by your project.
+
+```env
+PORT=5000
+```
+
+Add your actual API keys and database configuration if required. Never upload secret keys to GitHub.
+
+### 5. Start Development Server
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in Browser
+### 6. Open in Browser
 
 ```text
 http://localhost:5173
@@ -133,47 +134,41 @@ http://localhost:5173
 
 ---
 
-## 🎯 Our Vision
+## 🎯 Our Mission
 
-We believe the future of education is intelligent, interactive, and accessible.
+Our mission is to make intelligent learning accessible to everyone.
 
-ADYA AI aims to create a learning ecosystem where everyone can explore knowledge, develop technical skills, improve communication, and achieve personal growth with the power of artificial intelligence.
+We believe artificial intelligence should not just provide answers — it should help people understand, explore, create, and become better versions of themselves.
 
-**One Platform. Endless Learning. Limitless Possibilities.**
-
----
+ADYRA AI aims to bring education and technology together to build a smarter learning experience for the next generation.
 
 ## 🔮 Future Roadmap
 
-- [ ] Advanced AI personal tutor.
+- [ ] Advanced AI-powered personal tutor.
 - [ ] Personalized learning recommendations.
-- [ ] AI-powered learning analytics.
-- [ ] More programming languages.
-- [ ] Mobile application.
-- [ ] Advanced interactive courses.
-- [ ] Smart learning paths.
+- [ ] AI-generated quizzes and assessments.
+- [ ] Advanced student performance analytics.
+- [ ] More programming languages and coding tools.
+- [ ] AI-powered mobile learning application.
+- [ ] Gamified learning experiences.
+- [ ] Advanced multilingual support.
 
----
-
-## 👨‍💻 Developer
+## 👨‍💻 Creator
 
 **Aditya Vaghasiya**
 
-Full Stack Developer | AI Enthusiast
+Full Stack Developer | AI Enthusiast | Creative Thinker
 
-- GitHub: [@Jeelviradiya2006](https://github.com/Jeelviradiya2006)
-- Live Project: [ADYA AI](https://jlearning-ai.vercel.app/)
+- GitHub: [Jeelviradiya2006](https://github.com/Jeelviradiya2006)
 
 ---
 
 <p align="center">
-  ⭐ If you like ADYA AI, don't forget to star this repository!
-</p>
-
-<p align="center">
-  <strong>Built with ❤️, creativity, and the power of AI.</strong>
-</p>
-
-<p align="center">
-  © 2026 ADYA AI. All Rights Reserved.
+  <b>ADYRA AI</b>
+  <br/>
+  Intelligence Meets Education.
+  <br/><br/>
+  Built with ❤️, Creativity & Artificial Intelligence.
+  <br/><br/>
+  ⭐ Star this repository if you believe in the future of intelligent learning!
 </p>
